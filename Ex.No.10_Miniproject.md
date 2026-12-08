@@ -1,5 +1,5 @@
 # Ex.No: 10 | Implementation of 2D Mini-Project (Football Arcade Game)
-### Name: Yenuganti Prathyusha
+### Name: KARTHIK K
 ### DATE: 08-12-2026                                                                            
 ### REGISTER NUMBER : 212225040177
 
